@@ -1,0 +1,23 @@
+.contact-box{
+    background: linear-gradient(to right, #f3f2e3, #f9e3ed);
+}
+
+.custom-btn{
+    background: linear-gradient(to right, #f151a4, #ec429a, #ec8b40);
+    border: none;
+    outline: none;
+}
+
+.custom-btn:hover{
+    opacity: 0.9;
+}
+
+.icons{
+    color: #ec429a;
+}
+
+.icons :hover{
+    opacity: 0.7;
+}
+
+
